@@ -87,6 +87,8 @@ else:
 try:
     from routes.ingest import router as ingest_router
     from services.ratings_producer import (
+import utils.transport
+import utils.session
         start_producer,
         stop_producer,
         start_background_publisher,
